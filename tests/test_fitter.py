@@ -23,7 +23,7 @@ def _gen(dist_name: str, n: int = 2000, seed: int = 0) -> np.ndarray:
     if dist_name == "arcsine": return stats.arcsine.rvs(size=n, random_state=seed)
     if dist_name == "nakagami": return stats.nakagami.rvs(nu=2.0, size=n, random_state=seed)
     if dist_name == "rice": return stats.rice.rvs(b=2.0, scale=1.0, size=n, random_state=seed)
-    if dist_name == "gennorm": return stats.gennorm.rvs(beta=2.0, size=n, random_state=seed)
+    if dist_name == "gennorm": return stats.gennorm.rvs(beta=1.5, size=n, random_state=seed)
     if dist_name == "skewnorm": return stats.skewnorm.rvs(a=5.0, size=n, random_state=seed)
     
     raise ValueError(dist_name)
